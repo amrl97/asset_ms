@@ -1,0 +1,7 @@
+{
+    "company_code": "COMP",
+    "default_location_id": 1,
+    "default_category_id": 2,
+    "specs_type": "varchar",
+    "site_name": "Asset Management System"
+}

@@ -1,0 +1,7 @@
+{
+    "require": {
+        "tecnickcom/tcpdf": "^7.0",
+        "tecnickcom/tc-lib-pdf-font": "^3.12",
+        "dompdf/dompdf": "^3.1"
+    }
+}
